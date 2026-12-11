@@ -1,0 +1,50 @@
+{
+	"title": "Simone",
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "foreground",
+					"color": "#B02912",
+					"name": "Foreground"
+				},
+				{
+					"slug": "background",
+					"color": "#F7CECE",
+					"name": "Background"
+				},
+				{
+					"slug": "primary",
+					"color": "#B02912",
+					"name": "Primary"
+				},
+				{
+					"slug": "secondary",
+					"color": "#B02912",
+					"name": "Secondary"
+				},
+				{
+					"slug": "tertiary",
+					"color": "#B02912",
+					"name": "Tertiary"
+				},
+				{
+					"slug": "quaternary",
+					"color": "#FFF",
+					"name": "Quaternary"
+				}
+			]
+		}
+	},
+	"styles": {
+		"blocks": {
+			"core/button": {
+				"color": {
+					"text": "var(--wp--preset--color--quaternary)"
+				}
+			}
+		}
+	}
+}

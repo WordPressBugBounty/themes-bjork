@@ -7,7 +7,8 @@
 <!-- /wp:column -->
 
 <!-- wp:column {"width":"77%","style":{"spacing":{"blockGap":"var:preset|spacing|70"}}} -->
-<div class="wp-block-column" style="flex-basis:77%"><!-- wp:group {"style":{"spacing":{"blockGap":".25em"}},"layout":{"inherit":true,"type":"constrained"}} -->
+<div class="wp-block-column" style="flex-basis:77%"><!-- wp:group {"tagName":"main","style":{"spacing":{"blockGap":"var:preset|spacing|70"}}} -->
+<main class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":".25em"}},"layout":{"inherit":true,"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:post-date {"style":{"typography":{"fontStyle":"normal","fontWeight":"600"}},"textColor":"primary","fontSize":"heading-5"} /-->
 
 <!-- wp:post-title {"textAlign":"left","level":1} /--></div>
@@ -17,19 +18,7 @@
 
 <!-- wp:post-content {"layout":{"inherit":true}} /-->
 
-<!-- wp:group {"layout":{"inherit":true,"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"style":{"textColor":"primary","spacing":{"blockGap":"0.5em"}},"textColor":"secondary","className":"has-primary-color has-text-color","layout":{"type":"flex","orientation":"vertical","justifyContent":"left","flexWrap":"nowrap"},"fontSize":"small"} -->
-<div class="wp-block-group has-primary-color has-text-color has-secondary-color has-small-font-size"><!-- wp:group {"style":{"spacing":{"blockGap":"0.25em"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-<div class="wp-block-group"><!-- wp:paragraph -->
-<p>In</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:post-terms {"term":"category"} /--></div>
-<!-- /wp:group -->
-
-<!-- wp:post-terms {"term":"post_tag"} /--></div>
-<!-- /wp:group --></div>
-<!-- /wp:group -->
+<!-- wp:pattern {"slug":"bjork/hidden-post-terms"} /-->
 
 <!-- wp:template-part {"slug":"comments","className":"comments"} /-->
 
@@ -47,6 +36,7 @@
 <!-- wp:separator {"backgroundColor":"tertiary","className":"is-style-bjork-angled-separator-wide"} -->
 <hr class="wp-block-separator has-text-color has-tertiary-color has-alpha-channel-opacity has-tertiary-background-color has-background is-style-bjork-angled-separator-wide"/>
 <!-- /wp:separator --></div>
+<!-- /wp:group --></main>
 <!-- /wp:group -->
 
 <!-- wp:template-part {"slug":"footer","tagName":"footer","className":"site-footer"} /--></div>

@@ -1,9 +1,9 @@
 === Björk ===
 Contributors: Anlino
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=anders%40andersnoren%2ese&lc=US&item_name=Free%20WordPress%20Themes%20from%20Anders%20Noren&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
-Requires at least: 6.2
-Requires PHP: 5.6
-Tested up to: 7.1
+Requires at least: 7.0
+Requires PHP: 7.4
+Tested up to: 7.2
 Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -13,12 +13,12 @@ A minimal block theme for blogs and personal websites.
 
 == Description ==
 
-Björk is a minimal theme for blogs and personal websites. It features a sticky sidebar menu on desktop for quick and easy navigation, and the clean design puts your content front and center. Björk comes with seven different theme styles to choose from, and over 15 different block patterns that you can use to quickly build unique page layouts. Demo: https://bjork.andersnoren.se
+Björk is a minimal theme for blogs and personal websites. It features a sticky sidebar menu on desktop for quick and easy navigation, and the clean design puts your content front and center. Björk comes with 12 color palettes and six font pairings that you can mix and match, and over 15 different block patterns that you can use to quickly build unique page layouts. Demo: https://bjork.andersnoren.se
 
 
 == Installation ==
 
-1. Make sure you're running WordPress 6.1 or later.
+1. Make sure you’re running WordPress 7.0 or later.
 2. Upload the theme.
 3. Activate the theme.
 
@@ -40,6 +40,18 @@ Albert Sans font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
 Source: https://fonts.google.com/specimen/Albert+Sans/
 
+Geist Mono font
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Geist+Mono
+
+Literata font (instanced at the 12pt optical size)
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Literata
+
+Newsreader font (instanced at the 18pt optical size)
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Newsreader
+
 All illustrations in the theme files and screenshot.png by Anders Norén
 License: Creative Commons Zero, https://creativecommons.org/publicdomain/zero/1.0/
 
@@ -54,6 +66,28 @@ Open an issue in the Björk GitHub repository: https://github.com/andersnoren/bj
 
 
 == Changelog ==
+
+Version 1.1.0 (2026-12-11)
+-------------------------
+- Björk now requires WordPress 7.0 and PHP 7.4, and is tested with WordPress 7.2.
+- Split the style variations into 12 color palettes and six font pairings that can be mixed and matched in the Site Editor. Sites that have already chosen a style keep it.
+- Added six new color palettes (Paper, Night, Ingrid, Mono, Lilac and Forest) and three new font pairings (Paper, Mono and Forest), with Newsreader, Literata and Geist Mono included.
+- Improved text contrast in the Simone, Helena and Burton palettes. All color palettes now meet WCAG AA contrast for text. Helena also has a lighter background, and Burton has dark pagination arrows.
+- Cliff and Simone are now color palettes only, and Clayton is a font pairing only, since those settings were too close to the default to stand on their own.
+- The site title is now only an H1 on a front page that lists the latest posts, and a paragraph everywhere else, so each page has one H1. A heading level chosen in the block settings is kept.
+- Changes to templates and template parts, on sites where they haven't been modified in the Site Editor:
+	- The mobile menu now uses the new navigation overlay, with the same page menu and social icons as the desktop sidebar. Both come from shared Menu and Social Icons template parts, so a change to one shows up in both.
+	- Child pages are now always shown in the sidebar menu.
+	- Added a main landmark to single posts, pages and the No Title template, so the skip link works there.
+	- Made the text in templates translatable. The front page content now comes from a hidden pattern, so its text can be translated too.
+	- The hero on the front page now has one H1 instead of two, with no visual change.
+	- The copyright year in the footer now updates automatically, through a block binding.
+- Updated the block patterns to current block markup, with translatable text, new testimonials, real copy instead of placeholder text, X instead of Twitter, and descriptions.
+- The wide hero patterns now have one H1 instead of two, with no visual change.
+- Removed a repeated ID from the featured items pattern.
+- Fixed the full height hero pattern being hidden by the wide version, which used the same slug.
+- Trimmed the Literata and Geist Mono font files, and recompressed an illustration.
+- Updated the license header and the stylesheet version.
 
 Version 1.0.0 (2026-11-03)
 -------------------------
@@ -145,6 +179,9 @@ Version 0.1 (2022-09-02)
 
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+Requires WordPress 7.0. Separate color palettes and font pairings, six new palettes, a new mobile menu and translatable templates. Sites keep their chosen style.
 
 = 1.0.0 =
 Tested with WordPress 7.1, with an updated comments template.
